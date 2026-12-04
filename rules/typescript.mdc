@@ -1,5 +1,5 @@
 ---
-description: TypeScript 컴파일러 설정 — tsconfig.json, project references, React/NestJS 타입 옵션 작업 시 적용
+description: TypeScript 컴파일러 설정 — tsconfig.json, project references, 모노레포 라이브러리 빌드 작업 시 적용
 globs:
   - "tsconfig*.json"
   - "**/tsconfig*.json"
@@ -7,12 +7,11 @@ globs:
 
 # TypeScript 설정
 
-- **Vite/번들러 앱**: `moduleResolution: "bundler"`, `noEmit: true`, `jsx: "react-jsx"`. 앱은 emit 없이 타입체크만 한다.
-- **라이브러리 패키지**: `declaration` + `declarationMap` + `outDir: "dist"`. 테스트 파일은 `exclude`에 `**/*.test.*` 포함.
-- **React 19**: 반환 타입 명시 시 `React.JSX.Element`(`JSX.Element` 불가). `React.FC` 사용 금지. `@types/react`·`@types/react-dom` 명시 설치.
-- **project references + `tsc -b`**: 참조되는 프로젝트에 `--noEmit`을 같이 쓰면 `TS6310`이 난다 — references 패키지는 `tsc -b`만 사용한다.
-- **paths**: Vite alias와 `compilerOptions.paths`를 동기화하고, 모노레포에서는 각 패키지 `include`를 명시해 상대 경로 오류를 막는다.
+- **라이브러리 패키지**: `composite` + `references` + `tsc -b`, `rootDir: "src"`, `declaration`·`declarationMap`, 테스트는 `exclude`.
+- **Node가 직접 로드하는 패키지**는 `moduleResolution: "bundler"`여도 상대 import에 `.js`를 붙인다. 빠지면 Node ESM이 `ERR_MODULE_NOT_FOUND`를 낸다.
+- **`tsc -b`에 `--noEmit`을 붙이지 않는다**: references가 있으면 `TS6310`이 난다.
+- **공유 tsconfig에는 `include`를 두지 않는다**: extends한 설정의 경로는 기반 파일 위치 기준이다.
 
-세부 설정·앱/패키지별 예시:
+세부 내용:
 
-- [TypeScript 설정 가이드](../docs/typescript.md)
+- [TypeScript tsconfig 결정과 함정](../docs/typescript.md)
