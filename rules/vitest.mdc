@@ -17,7 +17,5 @@ globs:
 
 세부 가이드:
 
-- [Vitest 개요](../docs/vitest/README.md)
 - [기본 설정](../docs/vitest/vitest.md)
 - [테스트 전략](../docs/vitest/vitest-strategy.md)
-- [고급 옵션](../docs/vitest/vitest-options.md)

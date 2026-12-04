@@ -109,5 +109,4 @@ DATABASE_URL="sqlserver://localhost:1433;database=...;user=sa;password=...;encry
 
 ## 관련 문서
 
-- [환경 변수](./environment-variables.md) — 서버 사이드 env 관리
 - [Prisma 공식 SQL Server 문서](https://www.prisma.io/docs/orm/core-concepts/supported-databases/sql-server)

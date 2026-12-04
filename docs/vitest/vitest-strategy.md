@@ -354,17 +354,6 @@ pnpm dev
 
 이렇게 하면 라이브러리 코드 변경 시 자동으로 빌드되고, 데모 앱에서 즉시 확인할 수 있습니다.
 
-### CI/CD 파이프라인
-
-테스트를 CI/CD 파이프라인에 통합하는 상세한 방법은 별도 가이드를 참고하세요:
-
-👉 **[../cicd/quality-pipeline.md](../cicd/quality-pipeline.md)** - 품질 관리 파이프라인 가이드
-
-### 테스트 자동화 전략
-
-- **[GitHub Actions](../cicd/github-actions.md)**: GitHub 워크플로우에서 테스트 실행
-- **[Azure Pipelines](../cicd/azure-pipelines.md)**: Azure DevOps에서 테스트 관리
-
 ## 품질 관리
 
 ### 테스트 커버리지 목표
@@ -545,6 +534,4 @@ export default defineConfig({
 ## 관련 문서
 
 - [vitest.md](./vitest.md) - 기본 Vitest 설정
-- [vitest-options.md](./vitest-options.md) - 고급 옵션 및 대안
-- [../quality/README.md](../quality/README.md) - 코드 품질 관리
-- [../monorepo/README.md](../monorepo/README.md) - 모노레포 구성
+- [../vite/vite-lib.md](../vite/vite-lib.md) - 라이브러리 빌드 설정

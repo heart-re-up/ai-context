@@ -20,7 +20,7 @@ node apps/api/dist/main.js
 
 ## 대안
 
-### `nest start --watch`(권장, Lunacast 검증됨)
+### `nest start --watch`(권장, 실사용 검증됨)
 
 dev 런타임을 Nest CLI tsc 컴파일러로 바꾼다.
 
@@ -50,7 +50,7 @@ dev 런타임을 Nest CLI tsc 컴파일러로 바꾼다.
 }
 ```
 
-**Lunacast에서 확인한 사항 (2026-07-17)**
+**실제 프로젝트에서 확인한 사항 (2026-07-17)**
 
 - `tsconfig.build.json`이 없어도 `@nestjs/cli` v11은 `tsconfig.json`으로 폴백한다.
 - `tsconfig.json`의 `references`(project references)와 충돌하지 않는다 — Nest CLI tsc는 참조 그래프를 무시하고 워크스페이스 `packages/*/dist`를 일반 모듈로 해석한다.

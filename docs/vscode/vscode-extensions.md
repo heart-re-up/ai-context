@@ -132,5 +132,3 @@ cursor --install-extension /path/to/extension.vsix
 ## 관련 문서
 
 - [VS Code 설정](./vscode-settings.md) - 기본 설정 및 TypeScript 설정
-- [디버깅 설정](./vscode-launch.md) - launch.json 설정
-- [태스크 설정](./vscode-tasks.md) - tasks.json 설정

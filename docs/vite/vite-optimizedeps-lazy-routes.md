@@ -92,4 +92,4 @@ grep -E '"hash"|"browserHash"' node_modules/.vite/deps/_metadata.json
 
 ## 관련 문서
 
-- [개발 서버·HMR](./vite-dev.md) — Vite HMR 한계, 프록시 설정
+- [Vite 개발 서버 — `/api` 프록시가 항상 404](./vite-dev-proxy-prefix-mismatch.md)

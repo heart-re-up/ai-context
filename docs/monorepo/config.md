@@ -2,8 +2,6 @@
 
 모노레포에서 ESLint, TypeScript, Prettier 등의 설정 파일을 체계적으로 구조화하고 모듈간 공유하는 방법에 대한 가이드입니다.
 
-> 💡 **상세한 도구별 설정 방법**은 [`quality/` 디렉토리](../quality/README.md)를 참고하세요.
-
 ## 설정 파일 구조 전략
 
 ### 📁 packages/ 안에 접두사로 구분 (권장)
@@ -117,8 +115,6 @@ packages/tooling-prettier-config/
   "main": "index.js"
 }
 ```
-
-> 📖 **Prettier 상세 설정 방법**: [quality/prettier.md](../quality/prettier.md)
 
 ## 워크스페이스 통합
 

@@ -130,4 +130,3 @@ return [];
 | 문서 | 내용 |
 |------|------|
 | [convention-contract.md](./convention-contract.md) | 컴포넌트·훅 계약·네이밍 |
-| [quality/README.md](../quality/README.md) | ESLint·Prettier 등 품질 도구 |

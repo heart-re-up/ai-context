@@ -18,7 +18,5 @@ globs:
 
 앱·인프라별 가이드:
 
-- [Docker 개요](../docs/docker/README.md)
 - [Next.js](../docs/docker/nextjs.md)
 - [Nest.js](../docs/docker/nestjs.md)
-- [데이터베이스](../docs/docker/database.md)

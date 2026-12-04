@@ -51,6 +51,3 @@ VS Code에서 프로젝트 개발을 위한 최적 설정을 제공합니다.
 ## 관련 문서
 
 - [확장 프로그램](./vscode-extensions.md) - 추천 확장 프로그램 목록
-- [디버깅 설정](./vscode-launch.md) - launch.json 설정
-- [태스크 설정](./vscode-tasks.md) - tasks.json 설정
-- [전체 IDE 설정](./README.md) - IDE 설정 개요

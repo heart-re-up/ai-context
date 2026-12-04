@@ -67,4 +67,3 @@ Volta를 쓰는 프로젝트라면 `package.json`의 `volta` 필드가 Cloud VM�
 ## 관련 문서
 
 - [Cursor Automations 공식 문서](https://cursor.com/docs/cloud-agent/automations) — 트리거·Tools·Permission scope 레퍼런스
-- [버전 관리](../node/version-management.md) — `.nvmrc`, Volta 등 Node 버전 고정

@@ -56,10 +56,6 @@ CMD ["pnpm", "--filter=@project/api", "start:dev"]
 1. CI/CD에서 빌드 수행
 2. 빌드 결과물만 Docker 이미지에 포함
 
-CI/CD 파이프라인과 Docker 배포 전략에 대한 상세한 내용은 별도 가이드를 참고하세요:
-
-👉 **[../cicd/docker-deployment.md](../cicd/docker-deployment.md)** - Docker 배포 전략 가이드
-
 ### 최적화된 프로덕션 Dockerfile
 
 ```dockerfile

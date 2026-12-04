@@ -33,8 +33,6 @@ React 컴포넌트 테스트를 위해서는 **jsdom**을 권장합니다:
 - ✅ **안정성** - 충분히 검증된 환경
 - ✅ **풍부한 커뮤니티** 지원
 
-> **다른 환경 옵션들** (happy-dom, 브라우저 테스트 등)이 궁금하다면 [고급 옵션 가이드](./vitest-options.md)를 참고하세요.
-
 ## 기본 설정
 
 ### 설치
@@ -54,8 +52,6 @@ pnpm add -D @testing-library/react @testing-library/jest-dom @testing-library/us
 | `@testing-library/react`      | React 컴포넌트 렌더링/쿼리 | React 테스트 시 필수 |
 | `@testing-library/jest-dom`   | DOM 관련 assertion 확장    | 권장                 |
 | `@testing-library/user-event` | 사용자 상호작용 시뮬레이션 | 권장                 |
-
-> **더 많은 옵션과 대안들**이 궁금하다면 [고급 옵션 가이드](./vitest-options.md)를 참고하세요.
 
 ### 기본 vitest.config.ts
 
@@ -475,7 +471,4 @@ export default defineConfig({
 ## 관련 문서
 
 - [vitest-strategy.md](./vitest-strategy.md) - **테스트 전략 및 워크플로우**
-- [vitest-options.md](./vitest-options.md) - 고급 옵션 및 대안 환경
-- [../quality/README.md](../quality/README.md) - 코드 품질 도구
 - [../vite/vite-lib.md](../vite/vite-lib.md) - 라이브러리 빌드 설정
-- [../vite/vite-dev.md](../vite/vite-dev.md) - 개발 환경 설정

@@ -790,7 +790,7 @@ export default defineConfig({
 
 ### 라이브러리 테스트 설정
 
-라이브러리 테스트 환경 구성에 대한 자세한 내용은 [Vitest 테스트 설정 가이드](../vitest/README.md)를 참고하세요.
+라이브러리 테스트 환경 구성에 대한 자세한 내용은 [Vitest 테스트 설정 가이드](../vitest/vitest.md)를 참고하세요.
 
 ```bash
 # 테스트 관련 스크립트 (package.json)

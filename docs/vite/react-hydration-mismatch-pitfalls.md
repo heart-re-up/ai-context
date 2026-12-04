@@ -81,5 +81,4 @@ function App() {
 
 ## 관련 문서
 
-- [개발 서버·HMR](./vite-dev.md)
-- [환경 변수](./vite-env.md)
+- [Vite 개발 서버 — 504 (Outdated Optimize Dep)](./vite-optimizedeps-lazy-routes.md)
