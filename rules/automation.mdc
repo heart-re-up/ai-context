@@ -8,7 +8,7 @@ globs:
 
 # 개발 워크플로우 자동화
 
-- **Renovate**: 루트 `renovate.json` + `extends: ["config:recommended"]`로 시작한다. 첫 도입은 `dryRun: "full"`로 시뮬레이션하고, `timezone`을 두지 않으면 schedule이 UTC 기준으로 동작한다.
+- **Renovate**: `config:recommended` + `schedule:weekly` + `group:allNonMajor`, `rangeStrategy: "bump"`, peer 의존성 업데이트 끄기가 pnpm 모노레포의 공통 출발점이다. `ignoreDeps`는 정확한 이름만 받으므로 패턴은 `packageRules`의 `matchPackageNames` + `enabled: false`로 막는다.
 - **Cursor Cloud Agent**: 서브모듈 없이 클론되고, Cloud VM의 Node 버전이 로컬과 다를 수 있다.
 
 세부 내용:
