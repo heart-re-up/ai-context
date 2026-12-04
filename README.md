@@ -24,7 +24,7 @@ ai-context/
 ├── docs/
 │   ├── automation/   # Renovate, Cursor Cloud Agent 함정
 │   ├── conventions/  # 코드 주석·React 컴포넌트·훅 규약
-│   ├── docker/       # 이미지 구성 결정
+│   ├── docker/       # 모노레포 Node 서버 이미지
 │   ├── git/          # 개인 git 확장 명령
 │   ├── monorepo/     # 설정 패키지 구조, 구성 중 겪은 문제
 │   ├── node/         # NestJS·Prisma 런타임 함정
