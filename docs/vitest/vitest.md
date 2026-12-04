@@ -471,4 +471,3 @@ export default defineConfig({
 ## 관련 문서
 
 - [vitest-strategy.md](./vitest-strategy.md) - **테스트 전략 및 워크플로우**
-- [../vite/vite-lib.md](../vite/vite-lib.md) - 라이브러리 빌드 설정

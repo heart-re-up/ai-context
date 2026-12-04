@@ -534,4 +534,3 @@ export default defineConfig({
 ## 관련 문서
 
 - [vitest.md](./vitest.md) - 기본 Vitest 설정
-- [../vite/vite-lib.md](../vite/vite-lib.md) - 라이브러리 빌드 설정

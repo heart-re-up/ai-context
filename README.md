@@ -29,7 +29,7 @@ ai-context/
 │   ├── monorepo/     # 설정 패키지 구조, 구성 중 겪은 문제
 │   ├── node/         # NestJS·Prisma 런타임 함정
 │   ├── quality/      # ESLint 설정
-│   ├── vite/         # 라이브러리 빌드, dev 서버·하이드레이션 함정
+│   ├── vite/         # dev 서버·optimizeDeps·하이드레이션 함정
 │   ├── vitest/       # 테스트 설정과 전략
 │   ├── vscode/       # 추천 확장과 설정
 │   ├── wasm/         # COOP/COEP 제약과 함정
