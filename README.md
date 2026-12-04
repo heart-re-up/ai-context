@@ -30,7 +30,7 @@ ai-context/
 │   ├── node/         # NestJS·Prisma 런타임 함정
 │   ├── quality/      # ESLint 설정
 │   ├── vite/         # dev 서버·optimizeDeps·하이드레이션 함정
-│   ├── vitest/       # 테스트 설정과 전략
+│   ├── vitest/       # 모노레포 Vitest 운용과 CI 함정
 │   ├── vscode/       # 추천 확장과 설정
 │   ├── wasm/         # COOP/COEP 제약과 함정
 │   └── typescript.md

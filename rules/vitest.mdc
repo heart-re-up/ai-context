@@ -9,13 +9,11 @@ globs:
 
 # Vitest 테스트
 
-- **React/DOM 테스트**: `test.environment: "jsdom"` + `@testing-library/react` + `setupFiles`에서 `@testing-library/jest-dom` 로드.
-- **setupFiles**: `ResizeObserver`·`matchMedia` 등 브라우저 API는 테스트 전역에서 mock한다.
-- **alias**: `vitest.config`의 `resolve.alias`를 Vite/TSConfig와 동일하게 맞춘다.
-- **pre-commit 연동**: `vitest related --run`으로 변경 파일 관련 테스트만 실행한다(lint-staged 패턴).
-- **환경 선택**: 기본은 jsdom. 성능이 critical하고 DOM이 단순할 때만 happy-dom을 검토한다.
+- **패키지마다 `vitest.config.ts`**를 두고 turbo `test`는 `dependsOn: ["^build"]`로 의존 패키지의 `dist`를 먼저 만든다.
+- **기본 환경은 `node`**다. DOM 환경은 컴포넌트 렌더링을 테스트할 때만 켠다.
+- **테스트가 없는 패키지**의 `test` 스크립트는 `vitest run --passWithNoTests`로 둔다. 파일이 없으면 종료 코드 1이 난다.
+- **콜드 스타트가 큰 모듈**은 케이스 하나가 아니라 패키지 `testTimeout`을 올린다.
 
-세부 가이드:
+세부 내용:
 
-- [기본 설정](../docs/vitest/vitest.md)
-- [테스트 전략](../docs/vitest/vitest-strategy.md)
+- [모노레포 Vitest 운용](../docs/vitest/monorepo-vitest.md)
