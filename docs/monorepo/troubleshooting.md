@@ -61,4 +61,4 @@ export class User {
 
 ### 공유 flat config에서 `globals is not defined`
 
-공유 ESLint 설정 패키지의 환경별 파일(`node.mjs`, `browser.mjs`)에서 `globals.node`를 쓰면서 `import globals from "globals"`를 빠뜨리기 쉽다. 이때 설정 패키지의 `dependencies`에도 `globals`를 넣어야 한다. 소비하는 패키지 쪽에서는 pnpm의 엄격한 의존성 격리 때문에 해석되지 않는다.
+공유 ESLint 설정 패키지의 환경별 파일(`node.mjs`, `browser.mjs`)에서 `globals.node`를 쓰면서 `import globals from "globals"`를 빠뜨리기 쉽다. 이때 `globals`는 설정 패키지 자신의 의존성으로 선언해야 한다. 소비하는 패키지에만 설치돼 있으면 pnpm의 엄격한 의존성 격리 때문에 설정 패키지 쪽에서 해석되지 않는다.

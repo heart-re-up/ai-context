@@ -8,9 +8,9 @@ globs:
 
 - **ESLint 9+**: `.eslintrc*` 대신 flat config `eslint.config.mjs`를 쓴다. 플러그인은 `extends`가 아니라 명시적 `import` + 배열 항목으로 등록한다.
 - **역할 분리**: Prettier = 포맷, ESLint = 로직·품질. 포맷 규칙은 Prettier에 맡기고 ESLint와 충돌하지 않게 한다.
-- **모노레포**: 공유 설정은 `packages/tooling-*` 설정 패키지로 모으고, 각 워크스페이스는 그것을 import해 필요한 부분만 덧붙인다.
+- **모노레포**: 공유 설정은 `packages/tooling-*`로 모은다. 타입 정보 규칙의 `tsconfigRootDir`은 호출하는 쪽 디렉터리여야 하므로 설정 배열 대신 팩토리를 내보낸다.
 
 세부 설정:
 
 - [ESLint](../docs/quality/eslint.md)
-- [모노레포 설정 패키지 구현](../docs/quality/monorepo-config.md)
+- [공유 설정 패키지](../docs/monorepo/config-packages.md)

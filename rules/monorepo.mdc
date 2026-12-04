@@ -8,6 +8,6 @@ description: pnpm+Turbo 모노레포 구성 중 겪는 전형적 문제 — TS63
 
 - `TS6310: Referenced project '...' may not disable emit` → `tsc -b`에 `--noEmit`을 같이 쓰면 항상 발생. `references`가 있는 패키지의 `typecheck`는 `--noEmit` 없이 `tsc -b`만 쓴다.
 - 공유 tsconfig를 extends한 뒤 `TS18003: No inputs were found` → `include`는 기반 설정 파일 위치 기준으로 해석된다. 각 패키지에서 `include`를 직접 선언한다.
-- ESLint 공유 설정에서 `globals is not defined` → `globals` import와 설정 패키지 `dependencies` 누락.
+- ESLint 공유 설정에서 `globals is not defined` → `globals` import 누락, 또는 설정 패키지 자신의 의존성 선언 누락.
 
-공유 설정 패키지 구조는 [설정 관리 전략](../docs/monorepo/config.md)을 참고한다.
+공유 설정 패키지 구조는 [공유 설정 패키지](../docs/monorepo/config-packages.md)를 참고한다.
